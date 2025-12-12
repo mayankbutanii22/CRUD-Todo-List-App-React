@@ -1,0 +1,31 @@
+.search {
+  width: 100%;
+  padding: 12px;
+  background: #adc2f1;
+  color: black;
+  border: 1px solid #333;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+/* Tablet (max-width: 768px) */
+
+@media (max-width: 768px) {
+  .search {
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 8px;
+  }
+}
+
+/* Mobile (max-width: 480px) */
+
+@media (max-width: 480px) {
+  .search {
+    padding: 8px;
+    font-size: 14px;
+    border-radius: 8px;
+  }
+}
+

@@ -1,0 +1,39 @@
+.container {
+  padding: 40px;
+  background: #0f172a;
+  min-height: 100vh;
+}
+
+.title {
+  color: white;
+  text-align: center;
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Tablet (max-width: 768px) */
+
+@media (max-width: 768px) {
+  .container {
+    padding: 30px;
+  }
+
+  .title {
+    font-size: 26px;
+  }
+}
+
+/* Mobile (max-width: 480px) */
+
+@media (max-width: 480px) {
+  .container {
+    padding: 20px;
+  }
+
+  .title {
+    font-size: 22px;
+  }
+}
+
+
